@@ -1,0 +1,91 @@
+/* ── Admin Pages ─────────────────────────────────────────────── */
+.dashboard-charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}
+
+.chart-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: var(--space-5);
+  backdrop-filter: blur(16px);
+}
+
+.chart-card-title {
+  font-size: var(--font-base);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--space-4);
+}
+
+.recent-activity {
+  margin-top: var(--space-6);
+}
+
+.activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.activity-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-fast);
+}
+
+.activity-item:hover {
+  border-color: var(--border-color-hover);
+}
+
+.activity-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.activity-icon.purple { background: rgba(139, 92, 246, 0.15); color: var(--violet-400); }
+.activity-icon.blue { background: rgba(14, 165, 233, 0.15); color: var(--sky-400); }
+.activity-icon.green { background: rgba(16, 185, 129, 0.15); color: var(--emerald-400); }
+.activity-icon.amber { background: rgba(245, 158, 11, 0.15); color: var(--amber-400); }
+
+.activity-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.activity-text {
+  font-size: var(--font-sm);
+  color: var(--text-primary);
+}
+
+.activity-time {
+  font-size: var(--font-xs);
+  color: var(--text-muted);
+}
+
+/* Management table page header info row */
+.info-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-sm);
+  color: var(--text-muted);
+  margin-bottom: var(--space-2);
+}
+
+.spin-icon {
+  animation: spin 1s linear infinite;
+}

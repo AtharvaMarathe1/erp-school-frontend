@@ -1,0 +1,53 @@
+/* ── Teacher Pages ───────────────────────────────────────────── */
+.teacher-quick-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}
+
+.quick-action-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: var(--space-5);
+  backdrop-filter: blur(16px);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  text-align: center;
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.quick-action-card:hover {
+  border-color: var(--primary-400);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+  color: var(--text-primary);
+}
+
+.quick-action-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--space-3);
+  font-size: 22px;
+}
+
+.quick-action-icon.indigo { background: rgba(99, 102, 241, 0.15); color: var(--primary-400); }
+.quick-action-icon.emerald { background: rgba(16, 185, 129, 0.15); color: var(--emerald-400); }
+.quick-action-icon.amber { background: rgba(245, 158, 11, 0.15); color: var(--amber-400); }
+
+.quick-action-label {
+  font-size: var(--font-sm);
+  font-weight: 600;
+}
+
+.quick-action-desc {
+  font-size: var(--font-xs);
+  color: var(--text-muted);
+  margin-top: 2px;
+}
